@@ -1,0 +1,5 @@
+[component]
+name = "SigmaOS-kivy"
+version = "0.1.0"
+category = "platform"
+description = "Kivy multitouch Python GUI framework integration for SigmaOS"
