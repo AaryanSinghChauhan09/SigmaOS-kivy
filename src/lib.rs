@@ -1,5 +1,9 @@
 #![forbid(unsafe_code)]
 //! Kivy multitouch Python GUI framework integration for SigmaOS
+
+/// Kivy `.kv` language: rule/widget-tree/canvas parser.
+pub mod kv;
+
 use serde::{Deserialize, Serialize};
 use thiserror::Error;
 
