@@ -11,7 +11,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 - **Implementation:** Rust crate — 3 source file(s), ~866 LOC
 - **Language:** rust · **Maturity:** unknown
 - **Tests:** no `tests/` dir · **CI workflows:** 1
-- **Last commit:** Add Kivy .kv language parser: rules, widget tree, canvas instructions (2026-12-09)
+- **Last commit:** chore: regenerate agent status (2026-12-09)
 - **Working tree:** clean
 
 ## Connection status
