@@ -1,6 +1,6 @@
 ---
 name: sigmaos-kivy-maintenance
-description: Maintain SigmaOS-kivy (system): Kivy multitouch Python GUI framework integration for SigmaOS
+description: "Maintain SigmaOS-kivy (system): Kivy multitouch Python GUI framework integration for SigmaOS"
 ---
 
 # SigmaOS-kivy Maintenance & Parity Skill
