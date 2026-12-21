@@ -5,6 +5,12 @@
 - **Implementation:** Rust crate — 3 source file(s), ~866 non-empty LOC
 - **Tests:** none detected
 
+## Status
+
+**consolidated** — consolidated into `SigmaOS-desktop-app-platform`
+
+Identical ComponentEntry/ComponentRegistry template stub consolidated into SigmaOS-desktop-app-platform (working implementation); repo archived (reversible via unarchive).
+
 ## CLI
 
 ```
