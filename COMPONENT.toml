@@ -11,4 +11,4 @@ date = "2026-12-07"
 note = "Identical ComponentEntry/ComponentRegistry template stub consolidated into SigmaOS-desktop-app-platform (working implementation); repo archived (reversible via unarchive)."
 
 [maturity]
-status = "Implemented"
+status = "Consolidated"
