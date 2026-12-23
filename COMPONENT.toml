@@ -3,6 +3,7 @@ name = "SigmaOS-kivy"
 version = "0.1.0"
 category = "platform"
 description = "Kivy multitouch Python GUI framework integration for SigmaOS"
+language = "rust"
 license = "GPL-3.0-or-later"
 
 [consolidation]
